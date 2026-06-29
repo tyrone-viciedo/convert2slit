@@ -1,0 +1,5 @@
+# 入出力フォルダの中身を無視（フォルダ自体は追跡）
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
